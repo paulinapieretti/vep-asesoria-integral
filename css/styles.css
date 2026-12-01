@@ -1626,3 +1626,11 @@ section {
 .g-c img { object-position: 50% 50%; }
 .g-d img { object-position: 50% 40%; }
 .g-e img { object-position: 50% 42%; }
+
+/* Menú: sin cortes de línea y compacto en pantallas medianas */
+.nav-links a { white-space: nowrap; }
+
+@media (min-width: 1024px) and (max-width: 1259px) {
+  .nav-links { gap: 16px; font-size: 0.85rem; }
+  .header-cta { padding: 10px 14px; font-size: 0.85rem; }
+}
