@@ -1634,3 +1634,30 @@ section {
   .nav-links { gap: 16px; font-size: 0.85rem; }
   .header-cta { padding: 10px 14px; font-size: 0.85rem; }
 }
+
+/* Vencimientos: ARCA a la izquierda, API y Municipalidad apiladas a la derecha */
+@media (min-width: 768px) {
+  .venc-grid { grid-template-columns: 1.3fr 1fr; }
+  .venc-arca { grid-row: 1 / 3; }
+}
+
+.venc-compact {
+  display: flex;
+  flex-direction: column;
+}
+
+.venc-compact .venc-list {
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.venc-compact .venc-item {
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px dashed var(--border);
+}
+
+.venc-compact .venc-item .days {
+  font-size: 1.45rem;
+  font-weight: 700;
+}
